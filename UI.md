@@ -2,13 +2,11 @@
 
 A `CanvasInput` is a `CanvasRoundedBox` with subobjects for the cursor, placeholder, and text.
 
-By default, it renders a white rounded box with a light border and a shadow to the screen at the `x` and `y` position provided.
-
-If given, it renders a gray placeholder on top which only appears if there is no value.
+By default, it renders a white rounded box with a light border and a shadow to the screen at the `x` and `y` position provided. If given, it renders a gray placeholder on top which only appears if there is no value. It renders a blinking cursor when clicked on that hides when clicked outside.
 
 <img width="202" alt="Screenshot 2025-03-01 at 15 51 12 copy" src="https://github.com/user-attachments/assets/e2f88852-0b3d-4253-9205-82b3e77d854b" />
 
-It has a `focused` property that is set to `true` when it is clicked on and `false` when it is clicked outside. It renders a blinking cursor when clicked on that hides when clicked outside.
+It has a `focused` property that is set to `true` when it is clicked on and `false` when it is clicked outside.
 
 It fits its width to the placeholder text if not given an explicit width. 
 
