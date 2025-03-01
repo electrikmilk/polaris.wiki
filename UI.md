@@ -23,7 +23,7 @@ A `CanvasButton` is a `CanvasRoundedBox` with a subobject for the text.
 <img width="101" alt="Screenshot 2025-03-01 at 15 51 12 copy 2" src="https://github.com/user-attachments/assets/5849e19e-e149-4d27-9fe6-0345e2d4ff27" />
 
 ```
-CanvasButton(label: string)
+CanvasButton(label: string, x: Number = 0, y: Number = 0)
 ```
 
 To add a function call when the button is clicked extend the `CanvasButton` class and override the `onClick(ctx, canvas)` method.
