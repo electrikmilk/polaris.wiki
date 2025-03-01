@@ -47,3 +47,19 @@ class SubmitButton {
 ```
 
 You can update the text label of the button using the `setLabel(newLabel: String)`.
+
+## Canvas Checkbox
+
+A `CanvasCheckbox` is a `CanvasRoundedBox` with a subobject for the check icon.
+
+By default, it renders a white rounded box with a light border and a shadow to the screen at the `x` and `y` position provided. If set as checked, it renders orange background with an X check to indicate that it is checked.
+
+<img width="130" alt="Screenshot 2025-03-01 at 17 23 18" src="https://github.com/user-attachments/assets/38a2b27b-7abd-41fb-ae2c-b2fc6a0802e0" />
+
+The `checked` property is toggled `true` or `false` when clicked by the user.
+
+```javascript
+import {CanvasCheckbox} from 'polaris';
+
+const input = new CanvasCheckbox(checked: Boolean = false, x: Number = 0, y: Number = 0);
+```
