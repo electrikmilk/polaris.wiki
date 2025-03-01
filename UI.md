@@ -2,7 +2,7 @@
 
 A `CanvasInput` is a `CanvasRoundedBox` with subobjects for the cursor, placeholder, and text.
 
-It renders a rounded textbox with a light border and a shadow to the screen at the `x` and `y` position provided.
+By default, it renders a rounded textbox with a light border and a shadow to the screen at the `x` and `y` position provided.
 
 <img width="202" alt="Screenshot 2025-03-01 at 15 51 12 copy" src="https://github.com/user-attachments/assets/e2f88852-0b3d-4253-9205-82b3e77d854b" />
 
