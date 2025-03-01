@@ -10,8 +10,10 @@ It has a `focused` property that is set to `true` when it is clicked on and `fal
 
 It fits its width to the placeholder text if not given an explicit width. 
 
-```
-new CanvasInput(placeholder: String, x: Number = 0, y: Number = 0)
+```javascript
+import {CanvasInput} from 'polaris';
+
+const input = new CanvasInput(placeholder: String, x: Number = 0, y: Number = 0);
 ```
 
 It collects text input from the user and stores it in the `value` property on the object.
@@ -24,8 +26,24 @@ By default, it renders an orange rounded box with the label text given inside of
 
 <img width="101" alt="Screenshot 2025-03-01 at 15 51 12 copy 2" src="https://github.com/user-attachments/assets/5849e19e-e149-4d27-9fe6-0345e2d4ff27" />
 
-```
-new CanvasButton(label: string, x: Number = 0, y: Number = 0)
+```javascript
+import {CanvasButton} from 'polaris';
+
+const button = new CanvasButton(label: string, x: Number = 0, y: Number = 0);
 ```
 
 To add a function call when the button is clicked extend the `CanvasButton` class and override the `onClick(ctx, canvas)` method.
+
+```javascript
+class SubmitButton {
+    constructor() {
+        super("Submit", 20, 20);
+    }
+
+    onClick(ctx,canvas) {
+        //
+    }
+}
+```
+
+You can update the text label of the button using the `setLabel(newLabel: String)`.
