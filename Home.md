@@ -1,1 +1,1 @@
-Welcome to the Polaris wiki!
+Welcome to the Polaris ✦ wiki!
