@@ -20,6 +20,8 @@ It collects text input from the user and stores it in the `value` property on th
 
 A `CanvasButton` is a `CanvasRoundedBox` with a subobject for the text.
 
+By default, it renders a orange rounded box with the label text given inside of it with a shadow.
+
 <img width="101" alt="Screenshot 2025-03-01 at 15 51 12 copy 2" src="https://github.com/user-attachments/assets/5849e19e-e149-4d27-9fe6-0345e2d4ff27" />
 
 ```
