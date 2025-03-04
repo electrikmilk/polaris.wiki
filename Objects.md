@@ -65,11 +65,15 @@ Objects have a `margin` property for spacing the object from the corners of the 
 
 The methods `safeAreaTop()`, `safeAreaLeft(canvas), `safeAreaRight(canvas), `safeAreaBottom(canvas)` all use this property to help position the object within the margin by using them to set `x`, `y`, `width`, `height`, etc. relative to the size of the screen.
 
+```javascript
+this.x = this.safeAreaLeft()
+```
+
 The methods `marginWidth(canvas)` and `marginHeight(canvas)` provide the width or height that will fit the object within the `margin` property relative to the width or height of the screen.
 
 ```javascript
-this.x = this.safeAreaLeft()
 this.width = this.marginWidth()
+this.height = this.marginHeight()
 ```
 
 ## Subobjects
