@@ -1,9 +1,5 @@
 The base class of all objects, everything you can render to the screen is a `CanvasObject`, if not it extends a class that extends a `CanvasObject`.
 
-## Basics
-
-Every object has the following properties:
-
 ## Ordering
 
 Every object has an `order` property. This is used to sort objects by this property to ensure they are rendered in the proper order.
