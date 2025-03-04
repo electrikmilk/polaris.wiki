@@ -61,7 +61,7 @@ However, there are the methods `scaleUp(increment = 10)` and `scaleDown(decremen
 
 ### Rotation
 
-An object can be easily rotated by setting the `angle` property.
+An object can be rotated by setting the `angle` property.
 
 ## Margin
 
