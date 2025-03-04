@@ -110,6 +110,14 @@ this.width = this.marginWidth()
 this.height = this.marginHeight()
 ```
 
+## Styling
+
+### Properties
+
+- `fill: String` - The color of the fill of the object.
+- `stroke: String` - The color of the object's border.
+- `strokeWidth: Number` - The width of the object's border.
+
 ## Subobjects
 
 Objects have an object property called `subObjects`. This primarily allows you to control multiple objects from a base object. For instance, you can put text on top of a `CanvasBox` and update the text by having the `CanvasText` as a subobject.
