@@ -1,4 +1,4 @@
-## Object mouse events and effects
+## Object Events and Effects
 
 Objects have properties you can use to check the current state of the object relative to the mouse or set effects when the mouse interacts with the object.
 
