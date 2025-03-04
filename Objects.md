@@ -14,7 +14,7 @@ Set the `hidden` boolean to `true` to exclude the object from the scene.
 
 Set the `invisible` property to `true` to simply not render the object.
 
-You can also use the `opacity` property to partially or completely hide an object but still technically render the object.
+You can also use the `opacity` property to partially or completely hide an object, but still technically render it.
 
 ## Flashing
 
