@@ -12,7 +12,7 @@ new Game('#game', 640, 480, {
 
 ## Setting Text
 
-The current text to be rendered is the `text` property.
+The current text to be rendered is the `text` property. To update the text, it is recommended to use the `setText()` method to ensure that the text is resized properly.
 
 ```javascript
 const text = new CanvasText("Hello, World!");
