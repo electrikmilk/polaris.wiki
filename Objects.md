@@ -6,9 +6,9 @@ It takes a string with the two positions separated by a space.
 
 #### Positions:
 
-`x y`
+`y x`
 
-- x: left, middle, right
 - y: top, center, bottom
+- x: left, middle, right
 
 **Default:** `top left`
