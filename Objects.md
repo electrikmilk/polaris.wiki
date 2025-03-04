@@ -8,7 +8,7 @@ Every object has the following properties:
 
 Every object has an `order` property. This is used to sort objects by this property to ensure they are rendered in the proper order.
 
-## Hiding and invisibility
+## Visibility
 
 Set the `hidden` boolean to `true` to exclude the object from the scene.
 
