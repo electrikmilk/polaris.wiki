@@ -1,5 +1,11 @@
 The base class of all objects, everything you can render to the screen is a `CanvasObject`, if not it extends a class that extends a `CanvasObject`.
 
+## Subobjects
+
+Objects have an object property called `subObjects`. This primarily allows you to control multiple objects from a base object. For instance, you can put text on top of a `CanvasBox` and update the text by having the `CanvasText` as a subobject.
+
+Subobjects `x` and `y` properties are relative to their parent object.
+
 ## Flashing
 
 Flash an object on the screen. It toggles the object boolean property `invisible`. `ms` is how long between toggling invisibility.
