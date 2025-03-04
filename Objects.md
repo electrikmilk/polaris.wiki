@@ -69,7 +69,7 @@ The methods `marginWidth(canvas)` and `marginHeight(canvas)` provide the width o
 
 ```javascript
 this.x = this.safeAreaLeft()
-this.width = this.marginWidth
+this.width = this.marginWidth()
 ```
 
 ## Subobjects
