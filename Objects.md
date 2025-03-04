@@ -1,3 +1,21 @@
+The base class of all objects, everything you can render to the screen is a `CanvasObject`, if not it extends a class that extends a `CanvasObject`.
+
+## Flash
+
+Flash an object on the screen. It toggles the object boolean property `invisible`. `ms` is how long between toggling invisibility.
+
+```javascript
+object.flash(ms = 100, times = 0);
+```
+
+Note that `times` is `0` by default, this means there are no times to check if we've reached, so it just flashes indefinitely.
+
+This is nice for some objects, but you eventually might want to stop flashing.
+
+```javascript
+object.stopFlashing();
+```
+
 ## Positioning
 
 You can position an object in an area of the screen automatically using the `position` property.
