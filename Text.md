@@ -22,8 +22,6 @@ text.setText('Actually, goodbye!'); // Sets `text` and resizes the object to fit
 class MyText extends CanvasText {
     text = 'Hello!';
 }
-
-
 ```
 
 ## Styling
