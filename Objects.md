@@ -6,11 +6,17 @@ Every object has an `order` property. This is used to sort objects by this prope
 
 ## Visibility
 
-Set the `hidden` boolean to `true` to exclude the object from the scene.
+### Properties
 
-Set the `invisible` property to `true` to simply not render the object.
+- `hidden: Boolean` - Exclude the object from the scene.
+- `invisible: Boolean` - Do not render the object.
+- `opacity: Number` - Partially or completely hide an object, but still technically render it.
 
-You can also use the `opacity` property to partially or completely hide an object, but still technically render it.
+### Methods
+
+- `toggle()` - If the object is hidden, show it or vice versa.
+- `show()` - Show the object.
+- `hide()` - Hide the object.
 
 ## Flashing
 
