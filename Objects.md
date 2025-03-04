@@ -6,7 +6,7 @@ If you want to render something custom, extend the `CanvasObject` class.
 
 By default a `CanvasObject` renders nothing. This is because it only has a placeholder `render()` method. This is the method that is run by the `CanvasRenderer`, requesting it to render the object using the canvas context.
 
-Override this method in your object that extends the `CanvasObject` class to render something to the canvas.
+Override this method to render something to the canvas.
 
 ```javascript
 class MyCanvasObject extends CanvasObject {
@@ -16,6 +16,19 @@ class MyCanvasObject extends CanvasObject {
     }
 }
 ```
+
+### Initialization
+
+When objects are added to a canvas renderer, it calls a method if it exists on the object called `init()`. Override this method in your object to initialize something about your object, for instance, if you need to size it using the canvas or canvas context.
+
+```javascript
+class MyCanvasObject extends CanvasObject {
+    init(canvas, ctx) {
+        this.width = canvas.width / 2;
+    }
+}
+```
+
 
 ## Ordering
 
