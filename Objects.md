@@ -51,6 +51,8 @@ It takes a string with the two positions separated by a space.
 
 An object's size can be set using the `width` and `height` properties. You can also use the `scale` property, to simply make the object larger or smaller that can easily be reset without needing to adjust the width and height.
 
+However, there are the methods `scaleUp(increment = 10)` and `scaleDown(decrement = 10)` to scale up and down the `width` and `height` of the object.
+
 ### Rotation
 
 An object can be easily rotated by setting the `angle` property.
