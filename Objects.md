@@ -8,7 +8,7 @@ By default a `CanvasObject` renders nothing. This is because it only has a place
 
 Override this method in your object that extends the `CanvasObject` class to render something to the canvas.
 
-```
+```javascript
 class MyCanvasObject extends CanvasObject {
     render(ctx, canvas) {
         ctx.beginPath();
