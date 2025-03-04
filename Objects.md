@@ -10,3 +10,5 @@ It takes a string with the two positions separated by a space.
 
 - x: left, middle, right
 - y: top, center, bottom
+
+**Default:** `top left`
