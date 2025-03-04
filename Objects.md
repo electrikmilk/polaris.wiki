@@ -1,5 +1,22 @@
 The base class of all objects, everything you can render to the screen is a `CanvasObject`, if not it extends a class that extends a `CanvasObject`.
 
+## Rendering
+
+If you want to render something custom, extend the `CanvasObject` class.
+
+By default a `CanvasObject` renders nothing. This is because it only has a placeholder `render()` method. This is the method that is run by the `CanvasRenderer`, requesting it to render the object using the canvas context.
+
+Override this method in your object that extends the `CanvasObject` class to render something to the canvas.
+
+```
+class MyCanvasObject extends CanvasObject {
+    render(ctx, canvas) {
+        ctx.beginPath();
+        // ...
+    }
+}
+```
+
 ## Ordering
 
 Every object has an `order` property. This is used to sort objects by this property to ensure they are rendered in the proper order.
