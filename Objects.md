@@ -1,10 +1,20 @@
 The base class of all objects, everything you can render to the screen is a `CanvasObject`, if not it extends a class that extends a `CanvasObject`.
 
+## Basics
+
+Every object has the following properties:
+
+## Ordering
+
+Every object has an `order` property. This is used to sort objects by this property to ensure they are rendered in the proper order.
+
 ## Hiding and invisibility
 
 Set the `hidden` boolean to `true` to exclude the object from the scene.
 
 Set the `invisible` property to `true` to simply not render the object.
+
+You can also use the `opacity` property to partially or completely hide an object but still technically render the object.
 
 ## Flashing
 
@@ -22,9 +32,14 @@ This is nice for some objects, but you eventually might want to stop flashing.
 object.stopFlashing();
 ```
 
-## Positioning
 
-You can position an object in an area of the screen automatically using the `position` property.
+## Positioning, Sizing & Rotation
+
+### Position
+
+Objects can be in fixed positions using the `x` and `y` properties.
+
+You also can position an object in an area of the screen automatically using the `position` property.
 
 It takes a string with the two positions separated by a space.
 
@@ -36,6 +51,10 @@ It takes a string with the two positions separated by a space.
 - x: left, middle, right
 
 **Default:** `top left`
+
+### Size
+
+An object's size can be set using the `width` and `height` properties. You can also use the `scale` property, to simply make the object larger or smaller that can easily be reset without needing to adjust the width and height.
 
 ## Subobjects
 
