@@ -56,6 +56,10 @@ It takes a string with the two positions separated by a space.
 
 An object's size can be set using the `width` and `height` properties. You can also use the `scale` property, to simply make the object larger or smaller that can easily be reset without needing to adjust the width and height.
 
+### Rotation
+
+An object can be easily rotated by setting the `angle` property.
+
 ## Subobjects
 
 Objects have an object property called `subObjects`. This primarily allows you to control multiple objects from a base object. For instance, you can put text on top of a `CanvasBox` and update the text by having the `CanvasText` as a subobject.
