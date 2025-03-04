@@ -28,7 +28,7 @@ object.flash(ms = 100, times = 0);
 
 Note that `times` is `0` by default, this means there are no times to check if we've reached, so it just flashes indefinitely.
 
-This is nice for some objects, but you eventually might want to stop flashing.
+This is nice for some objects, but if want to stop the flashing use the `stopFlashing()` method.
 
 ```javascript
 object.stopFlashing();
