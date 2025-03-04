@@ -1,5 +1,11 @@
 The base class of all objects, everything you can render to the screen is a `CanvasObject`, if not it extends a class that extends a `CanvasObject`.
 
+## Hiding and invisibility
+
+Set the `hidden` boolean to `true` to exclude the object from the scene.
+
+Set the `invisible` property to `true` to simply not render the object.
+
 ## Flashing
 
 Flash an object on the screen. It toggles the object boolean property `invisible`. `ms` is how long between toggling invisibility.
