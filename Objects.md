@@ -122,7 +122,7 @@ this.height = this.marginHeight()
 
 Objects have an object property called `subObjects`. This primarily allows you to control multiple objects from a base object. For instance, you can put text on top of a `CanvasBox` and update the text by having the `CanvasText` as a subobject.
 
-Subobjects `x` and `y` properties are relative to their parent object.
+Subobjects `x`, `y` and `angle` properties are relative to their parent object.
 
 ## Debug
 
