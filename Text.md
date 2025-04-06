@@ -17,11 +17,6 @@ The current text to be rendered is the `text` property. To update the text, it i
 ```javascript
 const text = new CanvasText("Hello, World!");
 text.setText('Actually, goodbye!'); // Sets `text` and resizes the object to fit the text.
-
-// or for more established text set the text initially...
-class MyText extends CanvasText {
-    text = 'Hello!';
-}
 ```
 
 ## Styling
