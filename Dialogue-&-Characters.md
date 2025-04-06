@@ -53,6 +53,8 @@ Or an expression you set on the characters:
 {char: CoolGuy, text: "", image: CoolGuy.images.HappyExpression}
 ```
 
+<img width="634" alt="Screenshot 2025-04-06 at 15 34 47" src="https://github.com/user-attachments/assets/12c7ee25-8466-4c83-b428-4323dd78f5ad" />
+
 ## Dialogue Format
 
 For basic dialogue, informing the player of something can be done with a simple array:
