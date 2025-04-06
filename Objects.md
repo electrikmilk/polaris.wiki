@@ -139,4 +139,6 @@ Set the `debug` property to `true` on an object to have it render debug informat
 - X & Y
 - Width & Height
 
-<img width="326" alt="Screenshot 2025-04-06 at 16 37 43" src="https://github.com/user-attachments/assets/31122150-8fba-4496-acc0-543d77bdb603" />
+It picks a random color to highlight the object and to color the debug panel.
+
+<img width="354" alt="Screenshot 2025-04-06 at 16 39 55" src="https://github.com/user-attachments/assets/e4ac1d46-5a09-41be-8418-53f4d7e1db9e" />
