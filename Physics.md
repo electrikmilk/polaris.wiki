@@ -41,7 +41,7 @@ colliding(object1, object2)
 
 If you know which shape types you are comparing, you can also use the base collision detection methods.
 
-```
+```javascript
 boxCollision(
         {
             x: 250,
@@ -68,7 +68,8 @@ circleCollision(
             y: 200,
             radius: 50
         }
-)
+);
+
 circleBoxCollision(
         // Circle
         {
@@ -83,5 +84,5 @@ circleBoxCollision(
             height: 100,
             width: 100
         }
-)
+);
 ```
