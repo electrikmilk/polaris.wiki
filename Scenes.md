@@ -14,7 +14,7 @@ new Game('#game', 640, 480, {
 
 For larger scenes, you'll likely want to create a `scenes` directory of JavaScript files for each scene:
 
-```
+```javascript
 // scenes/main-menu.js
 export default new Scene((renderer) => {
     // ...
@@ -23,7 +23,7 @@ export default new Scene((renderer) => {
 
 The renderer can then be used to add objects to the scene, using the `append()` method.
 
-```
+```javascript
 export default new Scene((renderer) => {
     const text = new CanvasText("Hello, World!");
 
