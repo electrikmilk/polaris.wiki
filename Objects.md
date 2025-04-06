@@ -39,8 +39,8 @@ Every object has an `order` property. This is used to sort objects by this prope
 ### Properties
 
 - `hidden: Boolean` - Exclude the object from the scene.
-- `invisible: Boolean` - Do not render the object.
-- `opacity: Number` - Partially or completely hide an object, but still technically render it.
+- `invisible: Boolean` - Prevents the object's `render()` function from being called. The debug display will still be shown. The `tick()` and `init()` functions will still be run.
+- `opacity: Number` - Partially or entirely hide an object, but technically render it.
 
 ### Methods
 
