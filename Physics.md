@@ -12,7 +12,20 @@ Key.pressed(['up'], () => {
 });
 ```
 
-Check if two objects are colliding manually or do some custom collision:
+## Shapes
+
+The default shape of an object is `rectangle` but can optionally be set to `circle` for curved collision detection with rectangles and other circles.
+
+- `rectangle`
+- `circle`
+
+## Manual collision checking
+
+## Colliding
+
+The `colliding()` method is agnostic to shape type and routes the calculation for you.
+
+Check if two objects are colliding manually:
 
 ```javascript
 const object1 = new CanvasObject({
@@ -26,18 +39,23 @@ const object2 = new CanvasObject({
 colliding(object1, object2)
 ```
 
-## Manual collision checking
+## Base collision detection functions
+
+If you know which shape types you are comparing, you can also use the base collision detection methods.
 
 ```
-// Custom collision detection
 boxCollision(
         {
             x: 250,
-            y: 180
+            y: 180,
+            height: 100,
+            width: 100
         },
         {
             x: 250,
-            y: 180
+            y: 180,
+            height: 100,
+            width: 100
         }
 );
 
@@ -68,10 +86,4 @@ circleBoxCollision(
             width: 100
         }
 )
-```
-
-
-
-```
-
 ```
