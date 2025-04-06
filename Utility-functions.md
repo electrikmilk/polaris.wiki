@@ -6,8 +6,6 @@ Wait for the next tick. This can give the microtime needed to ensure all values 
 await nextFrame();
 ```
 
----
-
 ### Sleep
 
 Sleep for `ms` milliseconds.
