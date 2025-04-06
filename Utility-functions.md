@@ -15,3 +15,23 @@ Sleep for `ms` milliseconds.
 ```javascript
 await sleep(ms);
 ```
+
+### Is Empty
+
+Check if a value is truly empty.
+
+| Empty  |  Not Empty |
+| ------ | ---------- |
+| `{}`, `[]`, `null`, `undefined`, `typeof 'undefined'` | `false`, `0` |
+
+```javascript
+if(empty(value)) {
+    //
+}
+```
+
+## Random Number
+
+```javascript
+randomInt(min, max);
+```
