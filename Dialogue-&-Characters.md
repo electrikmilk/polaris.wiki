@@ -10,7 +10,7 @@ const dialogueBox = new CanvasDialogueBox(dialogue, x = 10, y = 10, width = 500,
 
 `x`, `y`, `width`, and `height` are set automatically to position the box at the top of the screen.
 
-<img width="635" alt="Screenshot 2025-04-06 at 15 32 59" src="https://github.com/user-attachments/assets/45b23fc8-ef6a-45a9-8636-0a427a1f244f" />
+<img width="635" alt="Dialogue Box Example" src="https://github.com/user-attachments/assets/45b23fc8-ef6a-45a9-8636-0a427a1f244f" />
 
 The dialogue box includes a built-in typewriter text animation effect.
 
