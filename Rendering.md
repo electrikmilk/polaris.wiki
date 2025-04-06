@@ -17,3 +17,11 @@ Restores the current canvas context.
 ### `append(...canvasObj)`
 
 Append a canvas object to the rendering loop.
+
+### `fadeIn()`
+
+Run the `fadeIn()` method on all objects in the scene.
+
+### `fadeOut()`
+
+Run the `fadeOut()` method on all objects in the scene.
