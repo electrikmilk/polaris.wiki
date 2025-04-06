@@ -1,5 +1,7 @@
 Polaris includes a concept of characters and a fully functional dialogue box with a built-in typewriter effect.
 
+## Dialogue Box
+
 Create a dialogue box:
 
 ```javascript
