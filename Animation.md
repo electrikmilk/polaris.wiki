@@ -21,3 +21,10 @@ new ObjectAnimation(object, frames, msPerFrame = 1, times = 0)
 | `start()` | Start the animation. Returns a promise to wait for the animation to finish. |
 | `stop()`   | Stop the animation. |
 | `onEnd()`   | Override to do something when the animation finishes. |
+
+## Standard Animations
+
+These standard animation methods are on all objects. They are also on the scene renderer to fade in or out, all objects in a scene.
+
+- `fadeIn()`
+- `fadeOut()`
