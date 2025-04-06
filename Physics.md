@@ -1,6 +1,10 @@
-Polaris comes with built-in physics algorithms for handling object collision.
+Polaris comes with built-in physics algorithms for detecting object collision.
 
-You can do this automatically by moving objects using the `CanvasObject.move()` method. This method will automatically check if the object is allowed to move in a direction by checking if it is colliding with any other solid objects. Both objects must have `solid` set to `true`.
+## Automatic collision detection
+
+You can do this automatically using the `CanvasObject`'s `move()` method. This method will move the object automatically by incrementing its `x` or `y` property if the object is allowed to move in a direction by checking if it is colliding with any other solid objects.
+
+For automatic collision, objects in a scene you would like to have collision detection must have the `solid` property set to `true`.
 
 ```javascript
 Key.pressed(['up'], () => {
@@ -20,7 +24,11 @@ const object2 = new CanvasObject({
 })
 
 colliding(object1, object2)
+```
 
+## Manual collision checking
+
+```
 // Custom collision detection
 boxCollision(
         {
@@ -60,4 +68,10 @@ circleBoxCollision(
             width: 100
         }
 )
+```
+
+
+
+```
+
 ```
