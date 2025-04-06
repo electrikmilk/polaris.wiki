@@ -1,4 +1,4 @@
-Polaris includes a concept of characters and a fully functional dialogue box with a built-in typewriter effect.
+Polaris includes a default `Character` class and a fully functional dialogue box with a built-in typewriter effect, flashing indicator when there is more dialogue, and dialogue advances when the space is pressed.
 
 ## Dialogue Box
 
