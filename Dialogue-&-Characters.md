@@ -1,0 +1,69 @@
+Polaris includes a concept of characters and a fully functional dialogue box with a built-in typewriter effect.
+
+Create a dialogue box:
+
+```javascript
+const dialogueBox = new CanvasDialogueBox(dialogue, x = 10, y = 10, width = 500, height = 100);
+```
+
+`x`, `y`, `width`, and `height` are set automatically to be at the top of the screen.
+
+## Characters
+
+Create a character by extending the `Character` class:
+
+```javascript
+// characters/CoolGuy.js
+export default class CoolGuy extends Character {
+    name = 'Cool Guy';
+    image = '/assets/characters/coolguy.jpg';
+    images = {HappyExpression: '/assets/characters/coolguy_happy.jpg'};
+}
+```
+
+Set dialogue with a character:
+
+```javascript
+{char: CoolGuy, text: ""}
+```
+
+### Image
+
+The image is a `CanvasImage` subobject of the `CanvasDialogueBox`. Its position is set to be the end of the box. The dialogue text will wrap around to avoid overlaying the image.
+
+Set a custom image:
+
+```javascript
+{char: CoolGuy, text: "", image: '/assets/some-image.jpg'}
+```
+
+Or an expression you set on the characters:
+
+```javascript
+{char: CoolGuy, text: "", image: CoolGuy.images.HappyExpression}
+```
+
+## Dialogue Format
+
+For basic dialogue, informing the player of something can be done with a simple array:
+
+```javascript
+new CanvasDialogueBox(['line 1','line 2'])
+```
+
+Complex:
+
+```javascript
+new CanvasDialogueBox([
+  {char: Character, image: 'path/to/image.jpg', text: 'Test', onEnd: () => {}}
+])
+```
+
+They can also be mixed in the same array!
+
+```javascript
+new CanvasDialogueBox([
+    {char: CoolGuy, text: 'Anyways, smell ya later'},
+    '* Cool Guy leaves in the most cool and epic way you\'ve personally ever seen. You watch in awe.'
+])
+```
