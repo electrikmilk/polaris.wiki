@@ -51,7 +51,7 @@ Every object has an `order` property. This is used to sort objects by this prope
 | `show()`   | Show the object. |
 | `hide()`   | Hide the object. |
 
-## Flashing
+### Flashing
 
 Flash an object on the screen. It toggles the object's boolean property `invisible`. `ms` is how long between toggling invisibility.
 
