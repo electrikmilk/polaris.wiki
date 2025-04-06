@@ -2,7 +2,7 @@ Polaris comes with built-in physics algorithms for detecting object collision.
 
 ## Shapes
 
-Every object has a `shape` property for use in collision detection. The default shape of an object is `rectangle` but can optionally be set to `circle` for curved collision detection with rectangles and other circles.
+Every object has a `shape` property for use in automatic collision detection. The default shape of an object is `rectangle` but can optionally be set to `circle` for curved collision detection with rectangles and other circles.
 
 - `rectangle`
 - `circle`
