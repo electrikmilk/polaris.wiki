@@ -2,14 +2,12 @@ Scenes can be levels in your game, areas, new chapters in a visual novel, etc.
 
 In Polaris, a `Game` class is made up of scenes. Each scene has a short name like `start-menu` or `level1`, `characters-apartment`, etc.
 
-The scene then takes a handler function, which is provided the scene's renderer, which is created when the game loads the scene.
+The scene then takes a handler function, which is provided to the scene's renderer, which is created when the game loads the scene.
 
 ```javascript
 new Game('#game', 640, 480, {
     'start-menu': new Scene((renderer) => {
-        const text = new CanvasText("Hello, World!");
-
-        renderer.append(text);
+        // ...
     })
 })
 ```
@@ -23,4 +21,13 @@ export default new Scene((renderer) => {
 })
 ```
 
-The renderer 
+The renderer can then be used to add objects to the scene, using the `append()` method.
+
+```
+// scenes/main-menu.js
+export default new Scene((renderer) => {
+    const text = new CanvasText("Hello, World!");
+
+    renderer.append(text);
+})
+```
