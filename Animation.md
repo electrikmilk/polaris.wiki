@@ -28,3 +28,7 @@ These standard animation methods are on all objects. They are also on the scene 
 
 - `fadeIn()`
 - `fadeOut()`
+
+On objects only:
+
+- `toggleFade()`
