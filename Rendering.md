@@ -2,8 +2,6 @@
 
 A scene is provided a `renderer` which is an instance of `CanvasRenderer`.
 
-## Canvas
-
 ### `clearScreen()`
 
 Renders a `clearRect` to the entire canvas.
