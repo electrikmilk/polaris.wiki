@@ -26,15 +26,20 @@ The `colliding()` method is agnostic to shape type and routes the calculation fo
 Check if two objects are colliding manually:
 
 ```javascript
-const object1 = new CanvasObject({
-    solid: true
-})
-const object2 = new CanvasObject({
-    shape: 'circle',
-    solid: true
-})
+class TownShop extends CanvasImage {
+    width = 200;
+    width = 200;
 
-colliding(object1, object2)
+    constructor() {
+        super('./assets/town_shop.png')
+    }
+
+    tick() {
+        if (colliding(player, this)) {
+           game.loadScene('shop');
+        }
+    }
+}
 ```
 
 ## Base collision detection functions
