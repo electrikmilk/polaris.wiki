@@ -21,3 +21,7 @@ Override an object class and these methods to trigger events based on mouse inte
 | `onClick(ctx, canvas)` | The user has clicked on the object.  |
 | `onClickEnd(ctx, canvas)` | The user has released the left mouse button after clicking on the object. |
 | `onClickOutside(ctx, canvas)` | The user has clicked off of the object. |
+
+## Get Mouse Position
+
+You can import the global `Mouse` object, which is a `CanvasMouse` object. It has `x` and `y` properties you can use to base something on the position of the mouse.
