@@ -132,7 +132,7 @@ Subobjects `x`, `y`, and `angle` properties are relative to their parent object.
 
 ## Debug
 
-Set the `debug` property on an object to have it render debug information around your object.
+Set the `debug` property to `true` on an object to have it render debug information around your object.
 
 - Visibility
 - Hovering
