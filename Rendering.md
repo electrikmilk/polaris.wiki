@@ -1,36 +1,18 @@
 ## Methods
 
-A scene is provided a `renderer` which is an instance of `CanvasRenderer`.
+A scene is provided a `renderer` which is an instance of `CanvasRenderer` which has the following methods:
 
-### `clearScreen()`
-
-Renders a `clearRect` to the entire canvas.
-
----
-
-### `saveCtx()`
-
-Saves the current canvas context.
-
----
-
-### `restoreCtx()`
-
-Restores the current canvas context.
-
----
-
-### `append(...canvasObj)`
-
-Append a canvas object to the rendering loop.
-
----
-
-### `toggleFullscreen()`
-
-Toggle making the page full screen.
+| Method     | Description |
+|:-----------|:------------------------------------------------ |
+| `clearScreen()` | Renders a `clearRect` to the entire canvas. |
+| `saveCtx()`   | Saves the current canvas context. |
+| `restoreCtx()`   | Restores the current canvas context. |
+| `append(...canvasObj)`   | Append a canvas object to the rendering loop. |
+| `toggleFullscreen()` | Toggle making the page full screen. |
 
 ## Animations
+
+Animate all objects in the scene.
 
 ### `fadeIn()`
 
