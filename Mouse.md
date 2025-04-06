@@ -13,6 +13,8 @@ Objects have properties you can use to check the current state of the object rel
 
 Override an object class and these methods to trigger events based on mouse interaction.
 
+**CAUTION:** Hover methods are run on very tick that the mouse is, or is not, hovering the object. This may also impact animations.
+
 | Method | Description |
 |:-------|:------------|
 | `onHover(ctx, canvas)` | The mouse has hovered over the object. |
