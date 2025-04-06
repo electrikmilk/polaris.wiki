@@ -14,12 +14,7 @@ A scene is provided a `renderer` which is an instance of `CanvasRenderer` which 
 
 Animate all objects in the scene.
 
-### `fadeIn()`
-
-Run the `fadeIn()` method on all objects in the scene.
-
----
-
-### `fadeOut()`
-
-Run the `fadeOut()` method on all objects in the scene.
+| Method     | Description |
+|:-----------|:------------------------------------------------ |
+| `fadeIn()` | Run the `fadeIn()` method on all objects in the scene. |
+| `fadeOut()`   | Run the `fadeOut()` method on all objects in the scene. |
