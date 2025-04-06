@@ -32,12 +32,12 @@ Key.up(['w'], () => {
     obj.move(renderer, 'up', 10);
 });
 Key.up(['a'], () => {
-    obj.move(renderer, 'up', 10);
+    obj.move(renderer, 'left', 10);
 });
 Key.up(['s'], () => {
-    obj.move(renderer, 'up', 10);
+    obj.move(renderer, 'right', 10);
 });
 Key.up(['d'], () => {
-    obj.move(renderer, 'up', 10);
+    obj.move(renderer, 'down', 10);
 });
 ```
