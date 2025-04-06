@@ -21,8 +21,6 @@ The default shape of an object is `rectangle` but can optionally be set to `circ
 
 ## Manual collision checking
 
-## Colliding
-
 The `colliding()` method is agnostic to shape type and routes the calculation for you.
 
 Check if two objects are colliding manually:
