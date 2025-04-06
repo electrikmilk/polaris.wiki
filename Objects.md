@@ -4,9 +4,9 @@ The base class of all objects, everything you can render to the screen is a `Can
 
 If you want to render something custom, extend the `CanvasObject` class.
 
-By default a `CanvasObject` renders nothing. This is because it only has a placeholder `render()` method. This is the method that is run by the `CanvasRenderer`, requesting it to render the object using the canvas context.
+By default, a `CanvasObject` renders nothing. This is because it only has a placeholder `render()` method. This is the method that is run by the `CanvasRenderer`, requesting it to render the object using the canvas context.
 
-Override this method to render something to the canvas.
+Override this method in your own `CanvasObject` class to render something to the canvas.
 
 ```javascript
 class MyCanvasObject extends CanvasObject {
