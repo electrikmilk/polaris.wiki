@@ -29,7 +29,6 @@ class MyCanvasObject extends CanvasObject {
 }
 ```
 
-
 ## Ordering
 
 Every object has an `order` property. This is used to sort objects by this property to ensure they are rendered in the proper order.
@@ -137,6 +136,8 @@ new CanvasShadow(color, blur = 0, offsetX = 0, offsetY = 0);
 ```javascript
 new CanvasGradient(colors, type = 'linear', ratio = 0, angle = 0);
 ```
+
+The types are 'linear' and 'radial'.
 
 ## Subobjects
 
