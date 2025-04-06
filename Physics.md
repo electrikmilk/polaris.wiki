@@ -19,7 +19,7 @@ The default shape of an object is `rectangle` but can optionally be set to `circ
 - `rectangle`
 - `circle`
 
-## Manual collision checking
+## Manual collision detection
 
 The `colliding()` method is agnostic to shape type and routes the calculation for you.
 
