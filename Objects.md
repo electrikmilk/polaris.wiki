@@ -46,19 +46,21 @@ Every object has an `order` property. This is used to sort objects by this prope
 
 ### Methods
 
-- `toggle()` - If the object is hidden, show it or vice versa.
-- `show()` - Show the object.
-- `hide()` - Hide the object.
+| Method     | Description |
+|:-----------|:------------------------------------------------ |
+| `toggle()` | If the object is hidden, show it or vice versa. |
+| `show()`   | Show the object. |
+| `hide()`   | Hide the object. |
 
 ## Flashing
 
-Flash an object on the screen. It toggles the object boolean property `invisible`. `ms` is how long between toggling invisibility.
+Flash an object on the screen. It toggles the object's boolean property `invisible`. `ms` is how long between toggling invisibility.
 
 ```javascript
 object.flash(ms = 100, times = 0);
 ```
 
-Note that `times` is `0` by default, this means there are no times to check if we've reached, so it just flashes indefinitely.
+Note that `times` is `0` by default; this means there are no times to check if we've reached, so it just flashes indefinitely.
 
 To stop the object flashing manually, use the `stopFlashing()` method.
 
@@ -80,14 +82,14 @@ It takes a string with the two positions separated by a space.
 
 `y x`
 
-- y: top, center, bottom
-- x: left, middle, right
+- **y:** top, center, bottom
+- **x:** left, middle, right
 
 **Default:** `top left`
 
 ### Size
 
-An object's size can be set using the `width` and `height` properties. You can also use the `scale` property, to simply make the object larger or smaller that can easily be reset without needing to adjust the width and height.
+An object's size can be set using the `width` and `height` properties. You can also use the `scale` property to simply make the object larger or smaller, which can easily be reset without needing to adjust the width and height.
 
 However, there are the methods `scaleUp(increment = 10)` and `scaleDown(decrement = 10)` to scale up and down the `width` and `height` of the object.
 
@@ -116,15 +118,17 @@ this.height = this.marginHeight()
 
 ### Properties
 
-- `fill: String` - The color of the fill of the object.
-- `stroke: String` - The color of the object's border.
-- `strokeWidth: Number` - The width of the object's border.
+| Property | Type | Description |
+|:---------|:-----|:------------|
+| `fill` | `String` | The color of the fill of the object. |
+| `stroke` | `String` | The color of the object's border. |
+| `strokeWidth` | `Number` | The width of the object's border. |
 
 ## Subobjects
 
 Objects have an object property called `subObjects`. This primarily allows you to control multiple objects from a base object. For instance, you can put text on top of a `CanvasBox` and update the text by having the `CanvasText` as a subobject.
 
-Subobjects `x`, `y` and `angle` properties are relative to their parent object.
+Subobjects `x`, `y`, and `angle` properties are relative to their parent object.
 
 ## Debug
 
