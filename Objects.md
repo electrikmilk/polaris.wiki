@@ -123,6 +123,20 @@ this.height = this.marginHeight()
 | `fill` | `String` | The color of the fill of the object. |
 | `stroke` | `String` | The color of the object's border. |
 | `strokeWidth` | `Number` | The width of the object's border. |
+| `shadow` | `CanvasShadow` | Create a `CanvasShadow` object. |
+| `gradient` | `CanvasGradient` | Create a `CanvasGradient` object. |
+
+### Shadow
+
+```javascript
+new CanvasShadow(color, blur = 0, offsetX = 0, offsetY = 0);
+```
+
+### Gradient
+
+```javascript
+new CanvasGradient(colors, type = 'linear', ratio = 0, angle = 0);
+```
 
 ## Subobjects
 
