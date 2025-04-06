@@ -1,0 +1,23 @@
+## Animation Classes
+
+### Base Animation Class
+
+```javascript
+new Animation(frames, msPerFrame = 1, times = 0)
+```
+
+### Object Animation Class
+
+Animations with an object reference:
+
+```javascript
+new ObjectAnimation(object, frames, msPerFrame = 1, times = 0)
+```
+
+## Methods
+
+| Method     | Description |
+|:-----------|:------------------------------------------------ |
+| `start()` | Start the animation. Returns a promise to wait for the animation to finish. |
+| `stop()`   | Stop the animation. |
+| `onEnd()`   | Override to do something when the animation finishes. |
