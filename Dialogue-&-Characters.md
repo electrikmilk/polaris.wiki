@@ -51,7 +51,14 @@ For basic dialogue, informing the player of something can be done with a simple 
 new CanvasDialogueBox(['line 1','line 2'])
 ```
 
-Complex:
+### Dialogue Object
+
+| Property     | Description |
+|:-----------|:------------------------------------------------ |
+| `char` | A `Character` object. Optional: If `image` property is set, it will be used if no `image` property is set on the dialogue object.  |
+| `image`   | Optional path to image to show during dialogue, overrides any `Character` image. |
+| `text`   | Dialogue text to display. |
+| `onEnd()` | Method that will be called when the dialogue has finished animating. |
 
 ```javascript
 new CanvasDialogueBox([
