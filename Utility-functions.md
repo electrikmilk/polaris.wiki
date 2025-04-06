@@ -1,4 +1,4 @@
-### Next Frame
+## Next Frame/Tick
 
 Wait for the next tick. This can give the microtime needed to ensure all values and states have been applied before proceeding to the next instruction. Useful for animation or reactivity.
 
@@ -6,7 +6,7 @@ Wait for the next tick. This can give the microtime needed to ensure all values 
 await nextFrame();
 ```
 
-### Sleep
+## Sleep
 
 Sleep for `ms` milliseconds.
 
@@ -14,7 +14,7 @@ Sleep for `ms` milliseconds.
 await sleep(ms);
 ```
 
-### Is Empty
+## Is Empty
 
 Check if a value is truly empty.
 
