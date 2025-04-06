@@ -97,7 +97,7 @@ An object can be rotated by setting the `angle` property.
 
 Objects have a `margin` property for spacing the object from the corners of the screen.
 
-The methods `safeAreaTop()`, `safeAreaLeft(canvas), `safeAreaRight(canvas), `safeAreaBottom(canvas)` all use this property to help position the object within the margin by using them to set `x`, `y`, `width`, `height`, etc. relative to the size of the screen.
+The methods `safeAreaTop()`, `safeAreaLeft(canvas)`, `safeAreaRight(canvas)`, `safeAreaBottom(canvas)` all use this property to help position the object within the margin by using them to set `x`, `y`, `width`, `height`, etc. relative to the size of the screen.
 
 ```javascript
 this.x = this.safeAreaLeft()
