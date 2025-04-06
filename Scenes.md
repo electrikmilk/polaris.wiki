@@ -24,7 +24,6 @@ export default new Scene((renderer) => {
 The renderer can then be used to add objects to the scene, using the `append()` method.
 
 ```
-// scenes/main-menu.js
 export default new Scene((renderer) => {
     const text = new CanvasText("Hello, World!");
 
