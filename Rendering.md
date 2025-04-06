@@ -8,13 +8,13 @@ A scene is provided a `renderer` which is an instance of `CanvasRenderer`.
 
 Renders a `clearRect` to the entire canvas.
 
---
+---
 
 ### `saveCtx()`
 
 Saves the current canvas context.
 
---
+---
 
 ### `restoreCtx()`
 
