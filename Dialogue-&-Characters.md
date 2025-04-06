@@ -6,7 +6,7 @@ Create a dialogue box:
 const dialogueBox = new CanvasDialogueBox(dialogue, x = 10, y = 10, width = 500, height = 100);
 ```
 
-`x`, `y`, `width`, and `height` are set automatically to be at the top of the screen.
+`x`, `y`, `width`, and `height` are set automatically to position the box at the top of the screen.
 
 ## Characters
 
