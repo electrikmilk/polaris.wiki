@@ -1,10 +1,10 @@
 Polaris comes with built-in physics algorithms for handling sprite collision.
 
-You can do this automatically by moving sprites using the `Sprite.move()` method. This method will automatically check if the sprite is allowed to move in a direction by checking if it is colliding with any other solid sprites. Both sprites must have `solid` set to `true`.
+You can do this automatically by moving sprites using the `CanvasObject.move()` method. This method will automatically check if the object is allowed to move in a direction by checking if it is colliding with any other solid objects. Both sprites must have `solid` set to `true`.
 
 ```javascript
 Key.pressed(['up'], () => {
-    object.move('up', 10);
+    object.move(renderer, 'up', 10);
 });
 ```
 
