@@ -67,9 +67,7 @@ To stop the object flashing manually, use the `stopFlashing()` method.
 object.stopFlashing();
 ```
 
-## Positioning, Sizing & Rotation
-
-### Position
+## Position
 
 Objects can be in fixed positions using the `x` and `y` properties.
 
@@ -77,7 +75,7 @@ You also can position an object in an area of the screen automatically using the
 
 It takes a string with the two positions separated by a space.
 
-#### Positions
+### Positions
 
 `y x`
 
@@ -86,13 +84,13 @@ It takes a string with the two positions separated by a space.
 
 **Default:** `top left`
 
-### Size
+## Size
 
 An object's size can be set using the `width` and `height` properties. You can also use the `scale` property to simply make the object larger or smaller, which can easily be reset without needing to adjust the width and height.
 
 However, there are the methods `scaleUp(increment = 10)` and `scaleDown(decrement = 10)` to scale up and down the `width` and `height` of the object.
 
-### Rotation
+## Rotation
 
 An object can be rotated by setting the `angle` property.
 
