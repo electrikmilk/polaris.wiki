@@ -21,7 +21,7 @@ export default new Scene((renderer) => {
 })
 ```
 
-The renderer can then be used to add objects to the scene, using the `append()` method.
+The [renderer](https://github.com/electrikmilk/polaris/wiki/Rendering) can then be used to add objects to the scene, using the `append()` method.
 
 ```javascript
 export default new Scene((renderer) => {
