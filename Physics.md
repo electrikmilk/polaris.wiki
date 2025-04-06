@@ -1,5 +1,12 @@
 Polaris comes with built-in physics algorithms for detecting object collision.
 
+## Shapes
+
+The default shape of an object is `rectangle` but can optionally be set to `circle` for curved collision detection with rectangles and other circles.
+
+- `rectangle`
+- `circle`
+
 ## Automatic collision detection
 
 You can do this automatically using the `CanvasObject`'s `move()` method. This method will move the object automatically by incrementing its `x` or `y` property if the object is allowed to move in a direction by checking if it is colliding with any other solid objects.
@@ -11,13 +18,6 @@ Key.pressed(['up'], () => {
     object.move(renderer, 'up', 10);
 });
 ```
-
-## Shapes
-
-The default shape of an object is `rectangle` but can optionally be set to `circle` for curved collision detection with rectangles and other circles.
-
-- `rectangle`
-- `circle`
 
 ## Manual collision detection
 
