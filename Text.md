@@ -10,6 +10,16 @@ new Game('#game', 640, 480, {
 })
 ```
 
+## Typewriter Effect
+
+The [CanvasDialogueBox](https://github.com/electrikmilk/polaris/wiki/Dialogue-&-Characters) does this by default, but if you would like to make a custom dialogue box, the typewriter effect is built into `CanvasText`.
+
+This will type the current text.
+
+```javascript
+text.type(ctx);
+```
+
 ## Setting Text
 
 The current text to be rendered is the `text` property. To update the text, it is recommended to use the `setText()` method to ensure that the text is resized properly.
