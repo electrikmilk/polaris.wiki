@@ -14,7 +14,7 @@ Animations with an object reference:
 new ObjectAnimation(object, frames = [], msPerFrame = 1, times = 0)
 ```
 
-In both classes, `frames` are an array of functions which animate something.
+In both classes, `frames` are an array of functions which modify something.
 
 ## Methods
 
