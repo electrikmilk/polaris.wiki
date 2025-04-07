@@ -79,8 +79,7 @@ It takes a string with the two positions separated by a space.
 
 `y x`
 
-- **y:** top, center, bottom
-- **x:** left, middle, right
+top, center, bottom
 
 **Default:** `top left`
 
