@@ -3,7 +3,7 @@
 ### Base Animation Class
 
 ```javascript
-new Animation(frames, msPerFrame = 1, times = 0)
+new Animation(frames = [], msPerFrame = 1, times = 0)
 ```
 
 ### Object Animation Class
@@ -11,8 +11,10 @@ new Animation(frames, msPerFrame = 1, times = 0)
 Animations with an object reference:
 
 ```javascript
-new ObjectAnimation(object, frames, msPerFrame = 1, times = 0)
+new ObjectAnimation(object, frames = [], msPerFrame = 1, times = 0)
 ```
+
+In both classes, `frames` are an array of functions which animate something.
 
 ## Methods
 
